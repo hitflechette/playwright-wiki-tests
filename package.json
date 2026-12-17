@@ -1,0 +1,7 @@
+{
+  "name": "playwright-wiki-tests",
+  "version": "1.0.0",
+  "dependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
